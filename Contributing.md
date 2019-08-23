@@ -16,13 +16,13 @@ If the change is specific to this printer or the specific changes for this proje
 # Community Guidelines (Same as the Marlin project)
 i3Plus+ is hosted on GitHub, so you’ll need a free GitHub user account to post issues and take part in development. GitHub provides tools to ban fake and SPAM users, but it’s up to each project to maintain general civility by adhering to some basic policies.
 
-    - Read and use the “New Issue” template for best results with bug reports and feature requests.
-    - Limit issues to a single topic. You can always spawn new issues if more topics arise.
-    - Keep discussions concise and limited to technical issues. Steer back to the main topic if sidetracked.
-    - Be respectful to other contributors, especially in disagreements. We want everyone to enjoy the experience.
-    - We have Zero Tolerance for personal attacks. Use other channels to discuss those issues. Contributors have been banned for violating this policy!
-    - Pay attention to your issues and follow up on them. Stale issues may be closed without notice.
-    - If your issue is resolved, please post a message and close it.
+- Read and use the “New Issue” template for best results with bug reports and feature requests.
+- Limit issues to a single topic. You can always spawn new issues if more topics arise.
+- Keep discussions concise and limited to technical issues. Steer back to the main topic if sidetracked.
+- Be respectful to other contributors, especially in disagreements. We want everyone to enjoy the experience.
+- We have _**Zero Tolerance**_ policy for personal attacks, racism, discrimination, or bigotry of any kind. There is no place for that kind of behavior here and users will be banned for violating this policy.
+- Pay attention to your issues and follow up on them. Stale issues may be closed without notice.
+- If your issue is resolved, please post a message and close it.
 
 
 
