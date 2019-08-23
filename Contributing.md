@@ -13,7 +13,7 @@ If the change is specific to this printer or the specific changes for this proje
 - Submit issues when you find them. If you come across some issue, let us know about it. File an issue with detailed steps to reproduce and we will look into it.
 - Promote the project. All open source projects need a community to help them live and thrive. If this project helped you out let others know and share the project around.
 
-# Community Guidelines (Same as the Marlin project)
+# Community Guidelines (basically the same as Marlin)
 i3Plus+ is hosted on GitHub, so you’ll need a free GitHub user account to post issues and take part in development. GitHub provides tools to ban fake and SPAM users, but it’s up to each project to maintain general civility by adhering to some basic policies.
 
 - Read and use the “New Issue” template for best results with bug reports and feature requests.
